@@ -1,18 +1,14 @@
-import React from "react";
-import ReactDOM from "react-dom/client";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
 
-import App from "./App";
+import "./index.css";
+import App from "./App.jsx";
 
 import CartProvider from "./context/CartContext";
 import WishlistProvider from "./context/WishlistContext";
 
-import "./index.css";
-
-ReactDOM.createRoot(
-  document.getElementById("root")
-).render(
-
-  <React.StrictMode>
+createRoot(document.getElementById("root")).render(
+  <StrictMode>
 
     <CartProvider>
 
@@ -24,6 +20,5 @@ ReactDOM.createRoot(
 
     </CartProvider>
 
-  </React.StrictMode>
-
+  </StrictMode>
 );
